@@ -1,7 +1,7 @@
 {
   "pack": {
     "min_format": 16,
-    "max_format": 123,
+    "max_format": 129,
     "description": [
       {
         "text": "API pack providing MC version",
@@ -12,14 +12,50 @@
         "color": "gray"
       }
     ],
-    "pack_format": 123,
+    "pack_format": 129,
     "supported_formats": {
       "min_inclusive": 16,
-      "max_inclusive": 123
+      "max_inclusive": 129
     }
   },
   "overlays": {
     "entries": [
+      {
+        "formats": 129,
+        "directory": "format_129",
+        "min_format": 129,
+        "max_format": 129
+      },
+      {
+        "formats": 128,
+        "directory": "format_128",
+        "min_format": 128,
+        "max_format": 128
+      },
+      {
+        "formats": 127,
+        "directory": "format_127",
+        "min_format": 127,
+        "max_format": 127
+      },
+      {
+        "formats": 126,
+        "directory": "format_126",
+        "min_format": 126,
+        "max_format": 126
+      },
+      {
+        "formats": 125,
+        "directory": "format_125",
+        "min_format": 125,
+        "max_format": 125
+      },
+      {
+        "formats": 124,
+        "directory": "format_124",
+        "min_format": 124,
+        "max_format": 124
+      },
       {
         "formats": 123,
         "directory": "format_123",
