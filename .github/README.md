@@ -41,7 +41,7 @@ To make use of that information in your pack, use `execute store ... run data ge
 
 If the datapack is marked as being for an older/newer version when investigated, no correct version info will be supplied or some functions could fail to load completely. Due to the way VerSion works out the current pack format, only version 1.20.2 and later (specifically, beginning with 23w31a) may be detected. For simplicity, only the major format number is taken into account.
 
-Currently, all versions up to 26.4 Snapshot 3 – pack format 123.0 – are detected, however this will be quickly expanded when Minecraft updates progress further.
+Currently, all versions up to 26.4 – pack format 129.0 – are detected, however this will be quickly expanded when Minecraft updates progress further.
 
 ## Versioning and License
 
